@@ -1,0 +1,12 @@
+target-version = "py312"
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM"]
+ignore = ["S310"]  # fixed https URLs only
+
+[format]
+exclude = ["*.md"]
+
+[lint.per-file-ignores]
+"scripts/scan_public.py" = ["S603", "S607"]

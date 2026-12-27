@@ -1,0 +1,7 @@
+# gitleaks configuration: default rules plus one allowlist.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 digests of vendored skill files (file names contain 'api', which trips generic-api-key)"
+paths = ['''^skills\.lock$''']
