@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hitechcloud",
+  "displayName": "HiTechCloud",
+  "version": "0.1.0",
+  "description": "Manage HiTechCloud services, VPS, domains, DNS, invoices and support tickets through the official customer MCP server, with Agent Skills.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my HiTechCloud services that are due in the next 14 days",
+    "Show the DNS records of my domain and flag any problems",
+    "Summarise my unpaid HiTechCloud invoices"
+  ],
+  "author": {
+    "name": "HiTechCloud Developers",
+    "url": "https://developers.hitechcloud.vn"
+  },
+  "homepage": "https://developers.hitechcloud.vn/ket-noi-mcp",
+  "repository": "https://github.com/hitechcloudvn/hitechcloud-gemini",
+  "license": "MIT",
+  "keywords": ["hitechcloud", "mcp", "cloud", "vps", "dns", "domains", "billing", "vietnam"]
+}
