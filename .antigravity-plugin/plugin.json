@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "hitechcloud",
   "displayName": "HiTechCloud",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Manage HiTechCloud services, VPS, domains, DNS, invoices and support tickets through the official customer MCP server, with Agent Skills.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
