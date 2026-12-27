@@ -35,7 +35,7 @@ Then sign in: run `agy`, type `/mcp`, select `hitechcloud_hitechcloud` marked `[
 gemini extensions install https://github.com/hitechcloudvn/hitechcloud-gemini
 ```
 
-Pin a release with `--ref v0.1.0`, update with `gemini extensions update hitechcloud`. Then sign in from an
+Pin a release with `--ref v0.1.1`, update with `gemini extensions update hitechcloud`. Then sign in from an
 interactive session:
 
 ```text

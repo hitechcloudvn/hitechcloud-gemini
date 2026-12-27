@@ -35,7 +35,7 @@ Installed → MCP Servers → Authenticate**.
 gemini extensions install https://github.com/hitechcloudvn/hitechcloud-gemini
 ```
 
-Cố định phiên bản bằng `--ref v0.1.0`, cập nhật bằng `gemini extensions update hitechcloud`. Rồi đăng nhập
+Cố định phiên bản bằng `--ref v0.1.1`, cập nhật bằng `gemini extensions update hitechcloud`. Rồi đăng nhập
 trong phiên tương tác:
 
 ```text
