@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-27
+
+### Added
+
+1. Gemini CLI extension `hitechcloud`: customer MCP server `https://mcp.hitechcloud.vn/mcp` (Streamable
+   HTTP, OAuth), context file `GEMINI.md`, commands `/hitechcloud:services`, `/hitechcloud:dns`,
+   `/hitechcloud:domain-check`, `/hitechcloud:invoices`, `/hitechcloud:ticket`.
+2. Antigravity plugin `hitechcloud` (`.antigravity-plugin/plugin.json`, `mcp_config.json`,
+   `rules/AGENTS.md`, logo, suggested prompts).
+3. Nine Agent Skills vendored unchanged from hitechcloud-skills v0.1.1.
+4. CI: `gemini extensions validate`, `agy plugin validate`, official Antigravity plugin JSON Schema,
+   skill sync check, Agent Skills validator, public-content scan and gitleaks. Release workflow.
+
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-gemini/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/hitechcloudvn/hitechcloud-gemini/releases/tag/v0.1.0
