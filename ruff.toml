@@ -7,3 +7,6 @@ ignore = ["S310"]  # fixed https URLs only
 
 [format]
 exclude = ["*.md"]
+
+[lint.per-file-ignores]
+"scripts/scan_public.py" = ["S603", "S607"]
