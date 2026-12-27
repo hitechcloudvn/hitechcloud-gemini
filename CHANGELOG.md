@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-27
+
+### Changed
+
+1. Skills re-vendored from hitechcloud-skills v0.1.2 (User API base URLs include `/api`).
+2. `scripts/scan_public.py` uses generic rules (no IPv4 literals, no internal or staff-only hosts).
+
 ## [0.1.0] - 2026-12-27
 
 ### Added
@@ -19,5 +26,6 @@ All notable changes to this project are documented here. The format follows
 4. CI: `gemini extensions validate`, `agy plugin validate`, official Antigravity plugin JSON Schema,
    skill sync check, Agent Skills validator, public-content scan and gitleaks. Release workflow.
 
-[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-gemini/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/hitechcloudvn/hitechcloud-gemini/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/hitechcloudvn/hitechcloud-gemini/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/hitechcloudvn/hitechcloud-gemini/releases/tag/v0.1.0
