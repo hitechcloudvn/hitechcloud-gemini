@@ -1,6 +1,6 @@
 {
   "name": "hitechcloud",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "HiTechCloud: manage your services, VPS, domains, DNS, invoices and support tickets through the official customer MCP server (OAuth), with Agent Skills and slash commands.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
