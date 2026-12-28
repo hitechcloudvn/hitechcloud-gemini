@@ -14,7 +14,7 @@ both:
 
 It connects your agent to **your own** HiTechCloud account through the customer MCP server
 `https://mcp.hitechcloud.vn/mcp` (Streamable HTTP, OAuth 2.1 with PKCE and dynamic client registration):
-services and VPS, domains, DNS, invoices, support tickets and profile.
+services and VPS, domains, DNS, invoices, support tickets, profile, legal documents and the customer APIs of subscribed services (eContract, eInvoice, Helpdesk, Pay Connect, eKYC, PKI, Status Page, Email Hybrid).
 
 ## Install
 

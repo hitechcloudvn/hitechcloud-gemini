@@ -1,7 +1,7 @@
 # HiTechCloud
 
 You can act on the signed-in customer's own HiTechCloud account through the MCP server `hitechcloud`
-(`https://mcp.hitechcloud.vn/mcp`): services and VPS, domains, DNS, invoices, support tickets and profile.
+(`https://mcp.hitechcloud.vn/mcp`): services and VPS, domains, DNS, invoices, support tickets, profile, legal documents and the customer APIs of subscribed services (eContract, eInvoice, Helpdesk, Pay Connect, eKYC, PKI, Status Page, Email Hybrid).
 The server only ever sees that one customer; the customer ID comes from the token, never from tool
 arguments. Detailed procedures live in the bundled skills (`hitechcloud-mcp`, `hitechcloud-dns`,
 `hitechcloud-domains`, `hitechcloud-billing`, `hitechcloud-support-tickets`, `hitechcloud-user-api`,
