@@ -1,12 +1,20 @@
-> **English** | [Tiếng Việt](README.vi.md)
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud for Gemini and Antigravity: One extension for Google's terminal agents, connected to your HiTechCloud account"></p>
 
-# HiTechCloud for Gemini CLI and Antigravity CLI
+# HiTechCloud for Gemini and Antigravity
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**English** · [Tiếng Việt](README.vi.md)
 
-Official [HiTechCloud](https://hitechcloud.vn) extension for Google's terminal agents. One repository is
-both:
+The official [HiTechCloud](https://hitechcloud.vn) extension for Google's terminal agents. It connects Gemini CLI, Antigravity CLI and the Antigravity App and IDE to **your own** account through the customer MCP server `https://mcp.hitechcloud.vn/mcp`: services and VPS, domains, DNS, invoices, tickets, profile, legal documents and the APIs of services you subscribe to.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-gemini-en.pptx), [PDF](docs/presentation/hitechcloud-gemini-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What you get in the terminal: MCP server; Slash commands; Context file; 52 skills"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Install → Authenticate → Choose scopes → Run a command"></p>
+
+## One repository, two formats
 
 1. a **Gemini CLI extension** (`gemini-extension.json`, `GEMINI.md`, `commands/`, `skills/`), and
 2. an **Antigravity plugin** (`.antigravity-plugin/plugin.json`, `mcp_config.json`, `rules/`, `skills/`)
@@ -35,7 +43,7 @@ Then sign in: run `agy`, type `/mcp`, select `hitechcloud_hitechcloud` marked `[
 gemini extensions install https://github.com/hitechcloudvn/hitechcloud-gemini
 ```
 
-Pin a release with `--ref v0.1.1`, update with `gemini extensions update hitechcloud`. Then sign in from an
+Pin a release with `--ref v0.4.2`, update with `gemini extensions update hitechcloud`. Then sign in from an
 interactive session:
 
 ```text
@@ -60,7 +68,7 @@ connection lasts. You can revoke it any time at my.hitechcloud.vn → **API & MC
 | Command | `/hitechcloud:domain-check <domain...>` | yes | converted to a skill on install |
 | Command | `/hitechcloud:invoices [unpaid\|all\|id]` | yes | converted to a skill on install |
 | Command | `/hitechcloud:ticket [number \| new: ...]` | yes | converted to a skill on install |
-| Skills | `hitechcloud-mcp`, `hitechcloud-dns`, `hitechcloud-domains`, `hitechcloud-billing`, `hitechcloud-support-tickets`, `hitechcloud-user-api`, `hitechcloud-ai-hub`, `hitechcloud-cli`, `hitechcloud-sdk` | yes | yes (`/<skill-name>`) |
+| Skills | 52 skills in [`skills/`](skills), among them `hitechcloud-mcp`, `hitechcloud-dns`, `hitechcloud-domains`, `hitechcloud-billing`, `hitechcloud-support-tickets`, `hitechcloud-user-api`, `hitechcloud-ai-hub`, `hitechcloud-cli`, `hitechcloud-sdk` | yes | yes (`/<skill-name>`) |
 
 The skills are copied unchanged from
 [hitechcloudvn/hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) (tag pinned in
@@ -128,12 +136,15 @@ The AI Gateway in [AI Hub](https://ai-hub.hitechcloud.vn) also speaks the Gemini
 
 ## Development
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 gemini extensions link .            # live-link into Gemini CLI
 gemini extensions validate .
 agy plugin validate --json .        # GEMINI.md and commands/ warnings are expected (multi-tool repo)
 python -I scripts/check_repo.py --schema
-python -I scripts/sync_skills.py --tag v0.1.1   # refresh vendored skills from hitechcloud-skills
+python -I scripts/sync_skills.py --tag v0.4.2   # refresh vendored skills from hitechcloud-skills
 ```
 
 Keep `rules/AGENTS.md` identical to `GEMINI.md` and bump `VERSION`, `gemini-extension.json` and
@@ -148,3 +159,7 @@ Keep `rules/AGENTS.md` identical to `GEMINI.md` and bump `VERSION`, `gemini-exte
 ## License
 
 [MIT](LICENSE)
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
