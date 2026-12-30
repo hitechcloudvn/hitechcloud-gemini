@@ -1,12 +1,20 @@
-> [English](README.md) | **Tiếng Việt**
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud cho Gemini và Antigravity: Một tiện ích cho các agent dòng lệnh của Google, nối với tài khoản HiTechCloud"></p>
 
-# HiTechCloud cho Gemini CLI và Antigravity CLI
+# HiTechCloud cho Gemini và Antigravity
 
-[![CI](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[English](README.md) · **Tiếng Việt**
 
-Tiện ích chính thức của [HiTechCloud](https://hitechcloud.vn) cho các agent dòng lệnh của Google. Một repo
-đồng thời là:
+Tiện ích chính thức của [HiTechCloud](https://hitechcloud.vn) cho các agent dòng lệnh của Google. Tiện ích nối Gemini CLI, Antigravity CLI, Antigravity App và IDE với **chính tài khoản** của bạn qua MCP khách hàng `https://mcp.hitechcloud.vn/mcp`: dịch vụ và VPS, tên miền, DNS, hoá đơn, ticket, hồ sơ, văn bản pháp lý và API của các dịch vụ bạn đang dùng.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-gemini-vi.pptx), [PDF](docs/presentation/hitechcloud-gemini-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Có gì trong terminal: Máy chủ MCP; Lệnh gạch chéo; Tệp ngữ cảnh; 52 skill"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Cài đặt → Xác thực → Chọn quyền → Chạy lệnh"></p>
+
+## Một repo, hai định dạng
 
 1. **extension Gemini CLI** (`gemini-extension.json`, `GEMINI.md`, `commands/`, `skills/`), và
 2. **plugin Antigravity** (`.antigravity-plugin/plugin.json`, `mcp_config.json`, `rules/`, `skills/`) cho
@@ -35,7 +43,7 @@ Installed → MCP Servers → Authenticate**.
 gemini extensions install https://github.com/hitechcloudvn/hitechcloud-gemini
 ```
 
-Cố định phiên bản bằng `--ref v0.1.1`, cập nhật bằng `gemini extensions update hitechcloud`. Rồi đăng nhập
+Cố định phiên bản bằng `--ref v0.4.2`, cập nhật bằng `gemini extensions update hitechcloud`. Rồi đăng nhập
 trong phiên tương tác:
 
 ```text
@@ -60,7 +68,7 @@ của tôi).
 | Lệnh | `/hitechcloud:domain-check <tên miền...>` | có | chuyển thành skill khi cài |
 | Lệnh | `/hitechcloud:invoices [unpaid\|all\|id]` | có | chuyển thành skill khi cài |
 | Lệnh | `/hitechcloud:ticket [số \| new: ...]` | có | chuyển thành skill khi cài |
-| Skill | `hitechcloud-mcp`, `hitechcloud-dns`, `hitechcloud-domains`, `hitechcloud-billing`, `hitechcloud-support-tickets`, `hitechcloud-user-api`, `hitechcloud-ai-hub`, `hitechcloud-cli`, `hitechcloud-sdk` | có | có (`/<tên-skill>`) |
+| Skill | 52 skill trong [`skills/`](skills), trong đó có `hitechcloud-mcp`, `hitechcloud-dns`, `hitechcloud-domains`, `hitechcloud-billing`, `hitechcloud-support-tickets`, `hitechcloud-user-api`, `hitechcloud-ai-hub`, `hitechcloud-cli`, `hitechcloud-sdk` | có | có (`/<tên-skill>`) |
 
 Skill được chép nguyên văn từ
 [hitechcloudvn/hitechcloud-skills](https://github.com/hitechcloudvn/hitechcloud-skills) (tag ghi trong
@@ -127,12 +135,15 @@ AI Gateway trong [AI Hub](https://ai-hub.hitechcloud.vn) nhận cả Gemini API 
 
 ## Phát triển
 
+[![CI](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-gemini/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ```bash
 gemini extensions link .            # liên kết trực tiếp vào Gemini CLI
 gemini extensions validate .
 agy plugin validate --json .        # cảnh báo GEMINI.md và commands/ là bình thường (repo đa công cụ)
 python -I scripts/check_repo.py --schema
-python -I scripts/sync_skills.py --tag v0.1.1   # làm mới skill từ hitechcloud-skills
+python -I scripts/sync_skills.py --tag v0.4.2   # làm mới skill từ hitechcloud-skills
 ```
 
 Giữ `rules/AGENTS.md` giống hệt `GEMINI.md`; tăng `VERSION`, `gemini-extension.json` và
@@ -147,3 +158,7 @@ Giữ `rules/AGENTS.md` giống hệt `GEMINI.md`; tăng `VERSION`, `gemini-exte
 ## Giấy phép
 
 [MIT](LICENSE)
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)
